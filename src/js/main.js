@@ -45,6 +45,15 @@ searchButton.addEventListener("click", async (event) => {
         return;
     }
 
+
+    loading.classList.remove("hidden")
+    errorMessage.classList.add("hidden")
+    emptyMessage.classList.add("hidden")
+
+
+    
+
+
     const recettes = await rechercheRecettes(motCle);
 
     if (recettes.length === 0) {
@@ -117,6 +126,8 @@ async function chargerRecettes() {
         afficherLesRecettes(recettes)
     } catch (error) {
         console.log("Erreur :", error)
+    }finally{
+        loading.classList.add("hidden")
     }
 
 }
