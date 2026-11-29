@@ -1,6 +1,6 @@
-# 🍳 Cuisine Club — Carnet de recettes
+#  Cuisine Club — Carnet de recettes
 
-## 📌 Présentation du projet
+##  Présentation du projet
 
 Cuisine Club est une application web développée dans le cadre d'un projet individuel à YouCode.
 
@@ -8,7 +8,7 @@ Elle permet aux membres du club cuisine de consulter des recettes, rechercher un
 
 L'application utilise l'API publique **DummyJSON** pour récupérer et manipuler les données sans avoir besoin de créer un serveur backend.
 
-## 🎯 Objectifs du projet
+##  Objectifs du projet
 
 - Afficher une liste de recettes avec leurs informations.
 - Rechercher des recettes par mot-clé.
@@ -17,7 +17,7 @@ L'application utilise l'API publique **DummyJSON** pour récupérer et manipuler
 - Gérer les états de chargement, les erreurs et les résultats vides.
 - Manipuler une API REST avec Axios.
 
-## 🛠️ Technologies utilisées
+##  Technologies utilisées
 
 - **HTML5** : structure de la page.
 - **Tailwind CSS** : mise en forme et design.
@@ -26,7 +26,7 @@ L'application utilise l'API publique **DummyJSON** pour récupérer et manipuler
 - **DummyJSON API** : récupération et manipulation des recettes.
 - **Git & GitHub** : gestion de versions et hébergement du projet.
 
-## 📂 Structure du projet
+##  Structure du projet
 
 ```text
 Cuisine-Club/
@@ -55,7 +55,7 @@ Cuisine-Club/
 | `validation.js` | Vérification des données du formulaire avant l'envoi. |
 | `affichage.js` | Affichage des recettes, messages et états de chargement dans le DOM. |
 
-## 🌐 API utilisée
+##  API utilisée
 
 **DummyJSON – Recipes API**
 
@@ -69,7 +69,7 @@ https://dummyjson.com
 
 L'application utilise une instance Axios créée avec `axios.create()` pour centraliser les appels API et définir un délai d'attente (`timeout`).
 
-### 📡 Tableau des requêtes API
+###  Tableau des requêtes API
 
 | Méthode | URL | Rôle |
 |---|---|---|
@@ -91,7 +91,7 @@ L'application utilise une instance Axios créée avec `axios.create()` pour cent
 
 La réponse du serveur est utilisée pour afficher la nouvelle recette dans la liste.
 
-## ✨ Fonctionnalités
+##  Fonctionnalités
 
 ### 1. Consulter les recettes
 - Afficher les recettes sous forme de cartes.
@@ -123,7 +123,7 @@ La réponse du serveur est utilisée pour afficher la nouvelle recette dans la l
 - Gérer les erreurs HTTP (404 et 500).
 - Afficher un bouton pour réessayer.
 
-## 🧪 Scénarios de tests manuels
+##  Scénarios de tests manuels
 
 | Test | Action | Résultat attendu |
 |---|---|---|
@@ -138,7 +138,7 @@ La réponse du serveur est utilisée pour afficher la nouvelle recette dans la l
 | Chargement | Lancer une requête API. | L'indicateur de chargement apparaît. |
 | Erreur serveur | Simuler une erreur API. | Un message d'erreur clair apparaît. |
 
-## ⚠️ Limitation de l'API
+##  Limitation de l'API
 
 DummyJSON est une API de démonstration.
 
@@ -146,7 +146,7 @@ Les opérations d'ajout et de suppression simulent le comportement d'un vrai ser
 
 Par conséquent, après le rechargement de la page, la liste initiale des recettes est restaurée.
 
-## 📸 Captures d'écran
+##  Captures d'écran
 
 Ajouter ici les captures d'écran de l'application :
 
@@ -156,18 +156,18 @@ Ajouter ici les captures d'écran de l'application :
 - Aucun résultat de recherche.
 - Formulaire d'ajout.
 
-## 📋 Gestion du projet
+##  Gestion du projet
 
 Le travail a été organisé à l'aide d'un tableau Kanban afin de suivre les tâches, leur progression et leur réalisation.
 
 **Lien du Kanban :** À compléter.
 
-## 🚀 Démonstration
+##  Démonstration
 
 - **GitHub Repository :** À compléter.
 - **GitHub Pages :** À compléter.
 
-## 👩‍💻 Réalisation
+##  Réalisation
 
 Projet individuel réalisé dans le cadre de la formation YouCode.
 

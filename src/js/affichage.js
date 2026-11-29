@@ -9,18 +9,32 @@ export function afficherLesRecettes(recettes) {
     recipeCount.textContent = recettes.length 
 
     recettes.forEach(function(recette){
+
         const carte = document.createElement("div")
+
         const image = document.createElement("img")
         image.src = recette.image
         carte.appendChild(image)
+
+
+
         const titre = document.createElement("h3") /*nom de recette */
         titre.textContent = recette.name
+
+
+
         const cuisine = document.createElement("p") /*pays */
         cuisine.textContent = recette.cuisine
         carte.appendChild(cuisine)
+
+
+
+
         const difficulty = document.createElement("p")  /*la difficulter */
         difficulty.textContent = recette.difficulty
         carte.appendChild(difficulty)
+
+        
         const temps = document.createElement("p") /*temps de prep */
         temps.textContent = recette.prepTimeMinutes + " min"
         carte.appendChild(temps)
@@ -64,6 +78,8 @@ export function afficherNouvelleRecette(recette) {
 
 
     const bouttonSuprimer = document.createElement("button")
+
+
     bouttonSuprimer.textContent = "supprimer"
     bouttonSuprimer.classList.add("border","border-red-500","text-red-600","rounded","px-3","py-1")
     bouttonSuprimer.dataset.id = recette.id
